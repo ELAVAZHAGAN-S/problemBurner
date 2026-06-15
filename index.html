@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Document</title>
+</head>
+
+<body>
+  <div id="index">
+    <div class="index">
+      <div class="inputBox">
+        <h1>Problem Burner</h1>
+        <div>
+          <div id="i-f">
+            <input type="text" name="problem" id="input" placeholder="enter your problem to burn" autocomplete="off">
+            <div id="error-msg">first enter your problem to burn</div>
+          </div>
+          <button id="btn" onclick="toggle()">Burn</button>
+          <div class="button-bg">
+            <div class="red flame"></div>
+            <div class="orange flame"></div>
+            <div class="white flame"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="note">Note : whatever you in this feild that can be burned after releif in that</div>
+
+  </div>
+
+
+  <div class="content">
+    <div class="background-highlight"></div>
+    <div class="page">
+      <div class="highlight"></div>
+      <div class="text">
+        <h1 id="inputVal"></h1>
+      </div>
+      <div class="burn">
+
+      </div>
+    </div>
+  </div>
+</body>
+<script src="script.js"></script>
+
+</html>
